@@ -29,3 +29,31 @@ Project Structure (work in progress)
 ---
 
  Developed independently as part of my MS CS application portfolio.
+
+ ## System Overview
+
+The system simulates three layers:
+
+- **IoT Device Layer**: multiple virtual devices generating timestamped
+  sensor data (temperature and CPU load).
+- **Edge Layer**: an edge node that decides whether to process data
+  locally or offload it to the cloud, based on device load and
+  temperature.
+- **Cloud Layer**: a simulated cloud node that performs more accurate
+  processing at the cost of additional latency.
+
+The goal is to study the trade-off between latency and (simulated)
+energy cost for three strategies:
+1. All processing at the edge  
+2. All processing in the cloud  
+3. Hybrid intelligent offloading (decision made at the edge)
+
+## How to Run
+
+1. Install dependencies:
+
+   ```bash
+   pip install pandas matplotlib
+
+
+2. python -m simulation.run_experiment
